@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": {
+      "value": "${AZURE_ENV_NAME}"
+    },
+    "location": {
+      "value": "${AZURE_LOCATION}"
+    },
+
+    "oauthTokenUrl": {
+      "value": "${OAUTH_TOKEN_URL}"
+    },
+    "oauthScope": {
+      "value": "${OAUTH_SCOPE}"
+    },
+    "downstreamMcpUrl": {
+      "value": "${DOWNSTREAM_MCP_URL}"
+    },
+
+    "mcpApiKeyValue": {
+      "value": "${MCP_API_KEY_VALUE}"
+    },
+    "oauthClientIdValue": {
+      "value": "${OAUTH_CLIENT_ID_VALUE}"
+    },
+    "oauthClientSecretValue": {
+      "value": "${OAUTH_CLIENT_SECRET_VALUE}"
+    }
+  }
+}

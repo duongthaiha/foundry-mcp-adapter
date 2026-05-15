@@ -1,0 +1,12 @@
+# Azure Developer CLI (AZD) configuration for foundry-mcp-adapter.
+# https://learn.microsoft.com/azure/developer/azure-developer-cli/
+name: foundry-mcp-adapter
+
+services:
+  mcp-proxy:
+    project: .
+    language: ts
+    host: containerapp
+    docker:
+      path: ./Dockerfile
+      remoteBuild: true

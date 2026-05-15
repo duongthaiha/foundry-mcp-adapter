@@ -1,0 +1,16 @@
+.git
+.gitignore
+.gitattributes
+.github
+.azure
+.squad
+.copilot
+node_modules
+dist
+.env
+.env.*
+tests
+*.test.ts
+*.spec.ts
+README.md
+CHANGELOG.md
