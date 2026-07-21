@@ -14,7 +14,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "applicationinsights": "^3.4.0",
+    "applicationinsights": "^3.15.1",
     "express": "^4.21.2"
   },
   "devDependencies": {
